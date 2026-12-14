@@ -1,0 +1,177 @@
+John Carter 
+Entre dois mundos 
+
+https://drive.google.com/file/d/1QOQLOlxaBS9knG3h00vkyFPIw3YS6hBH/view?fbclid=IwdGRjcAWKryxjbGNrBYqvJgEdeF4EZee3zA9yZiD7L3u27_JHERmk6OwP8ilC3OQieNSanOd-RoIvuqly
+
+
+
+Desenho 
+Por água abaixo 
+
+https://drive.google.com/file/d/11Jpfsm1Gw0H0tZrnmbiyvyC4INMgCHwF/view?fbclid=IwdGRjcAWKr5RjbGNrBYqvkWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8JXMhmIwmc9tETKPKY7kSg4QhZrvewW-FW4o01LqBv7n5lj7Dh-n0F_R9NA_aem_wObiO-ct5jQviB2pYtwMIQ
+
+
+Segurança de risco 
+
+
+https://drive.google.com/file/d/1_d46K9MFQUnOYXCP07oiHTM_NYRMyaWJ/view?fbclid=IwdGRjcAWKr91jbGNrBYqv2mV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfVjCBPL9ol4jUdB-WJ4XNDmrR_LQeFn7h8Ly-Y_GJJs32mqsTfv4_RDPVWVI_aem_2Isakiw-S4MQFI4Ctxq3sw
+
+Sequestro do metrô 123 
+
+https://drive.google.com/file/d/1LY0tAzebTF8maoUP4BxheAvhtFwM1X5L/view?fbclid=IwdGRjcAWLo6FjbGNrBYujnWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH5gjF6giBHL_HgA_aA4i3MmGseyoSSQAeHOeTSi7F_PnM7143GZD-Fs4SnK0_aem_wObiO-ct5jQviB2pYtwMIQ
+
+
+
+Zona Zero 
+
+https://drive.google.com/file/d/1lgArJZSuquzm_0r1EysUkJ4uyGZmuFS9/view?fbclid=IwdGRjcAWLo8tjbGNrBYujyGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH-e7hFivVX7EkqL4qIPl7PqOMB3QiHsKpzEk7R4VAvUvpu_Kkj9zC0RrWy6-_aem_wObiO-ct5jQviB2pYtwMIQ
+
+
+Desenho 
+Mulan
+
+https://drive.google.com/file/d/0B3baqLuxK3DacnVUWXZlVXJtX00/view?fbclid=IwdGRjcAWLpAJjbGNrBYuj_2V4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf5J-rcJsX37-XT_peTMLvF4nEGO0Myj3m0QQgY4TvbDhGFNJkvGdObZ_xqFY_aem_0H5elM4dqdsZIOsAYSiiXg&resourcekey=0-d2rznlalqJxumnlRr5tmDA
+
+
+Desenho 
+Aristocratas 1970
+
+https://drive.google.com/file/d/1N0q9bA_lbpE-1lwXn6MB8YEri0RRDxRU/view?fbclid=IwdGRjcAWLpEZjbGNrBYukKmV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfcsk-CJIh8iNJLVbWc_1L94zL2qI8n9L5UtggivyxGCCvHMO-dgRrY__3QEU_aem_Og6I5EJ4Ioj3uSdW7oIJCw
+
+
+
+
+Efeito Especial o Meteoro 
+
+https://drive.google.com/file/d/14_0CfzurNIGIOkFknL1Paaq-HPU50BKX/view?fbclid=IwdGRjcAWL6TRjbGNrBYvpMWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH5tuO_p8d9BKdlCIOEuQJA_Xkvg5RQhL6ZDKYVQAocOPibghrVYZoX2m629A_aem_wObiO-ct5jQviB2pYtwMIQ
+
+
+Licença para casar 
+
+
+https://drive.google.com/file/d/1XBSt_m1dBSCmPTLHYHr-3xtAjVpfAXdw/view?fbclid=IwdGRjcAWL6vtjbGNrBYvq-2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3shouC3WxjpAX0La939el6bHX7SmCHMmJNSbO1N23qD0PkUMlRug-exl5Od_aem_wObiO-ct5jQviB2pYtwMIQ
+
+
+Cânticos dos nomes 
+
+
+https://drive.google.com/file/d/1InvOtAce-3GVJunhq7U9xy1bgnkRlxku/view?fbclid=IwdGRjcAWL6ypjbGNrBYvrJ2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3cxNfIGXyv1pRfd-x-htO01DTsu9l8sELDE8M5JxZAG_QMVZ-CCOaTc1GXk_aem_wObiO-ct5jQviB2pYtwMIQ
+
+
+
+O Advogado dos 5 Crimes 
+
+
+https://drive.google.com/file/d/1_psQTuCOrp2CC3BZcPux4-EEaWX5u-FN/view?fbclid=IwdGRjcAWL60hjbGNrBYvrRmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3FGmuvj6Mdp6di0mT5EKvz5IF5OEzVqxadU9G9G2QRNh2buo-dLnTGcBW5G_aem_wObiO-ct5jQviB2pYtwMIQ
+
+
+
+Amigo Oculto 
+
+
+https://drive.google.com/file/d/1CW_dB7RrYyLFx19IC330FbDVf145RZKE/view?fbclid=IwdGRjcAWL621jbGNrBYvra2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHyMGMt8uEY-T0GHyAROfhEA4Jy-JVlckJQHIgfwSijwDK6ek61jBczWnI-AV_aem_wObiO-ct5jQviB2pYtwMIQ
+
+
+
+Vivos 
+
+
+https://drive.google.com/file/d/17K294LmM7ICSEYweOxtaka4iGi7HqNCB/view?fbclid=IwdGRjcAWL65NjbGNrBYvrkWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHyXgtE0mn5ndZbolULowcBwwZ1kyt-aJ6oIISUrac6yS-OMZ7I2HnNomE56H_aem_wObiO-ct5jQviB2pYtwMIQ
+
+
+
+O Caminho dos Crime 
+
+
+https://drive.google.com/file/d/1mrn8p2nn-oDytW91-n8gIEsZ6CLCzdT2/view?fbclid=IwdGRjcAWL661jbGNrBYvrqmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH80UWkbXfcGyR0s6fS04WNuoQLaW8CYGHVUzftpTHXcDSfDIEP7OjjZk-XSG_aem_wObiO-ct5jQviB2pYtwMIQ
+
+
+
+Pânico no Ar 
+
+https://drive.google.com/file/d/1cW8HwQQ72rGecFfkkV-hbzpAneS9tB1F/view?t=1463.523&fbclid=IwdGRjcAWMFfxjbGNrBYwV-WV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH-dDDT2IfvBBZSFajo0Y4boqznCrVj-V5_XhZt2_POrVX1GicxP2zWayUAQo_aem_wObiO-ct5jQviB2pYtwMIQ
+
+
+
+Irreversível 
+
+
+https://drive.google.com/file/d/1ykrevs5ShE4YngQo1V0vO6J1AexwRyju/view?fbclid=IwdGRjcAWMFnJjbGNrBYwWb2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH7t0hq6npdPOETZ1QC0uEH8WptqA_kfjRlwT4bYCQcDLPsNG2SVxnHGbOj8l_aem_wObiO-ct5jQviB2pYtwMIQ
+
+
+
+Desenho série 
+Corrida Maluca 
+
+https://drive.google.com/drive/mobile/folders/1ENvzMCpJb76YwvSZZqpzmAQmbT0Tqe72/1XwmFb78oe5mlVl4JLkWoER3VIhl73YKY?usp=sharing&fbclid=IwdGRjcAWMFpljbGNrBYwWi2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH--WWIVXSvCHxSZal8UVPHQhgezh06cj9MQVSNHPIPECvMHLIYoOASCADp1g_aem_wObiO-ct5jQviB2pYtwMIQ&sort=13&direction=a
+
+
+
+Desenho 
+Batman 1 temporada 
+
+
+https://drive.google.com/drive/mobile/folders/1I5ShJpUboRVZn37FQtdBb2u7iuqy1yM2/1Zu_BkIpkPsEbg1JtI2Xt9UgzO7GEsqvV/1mZxK84DvrGMoMcbFLIXDTm5nHbj-aooT?usp=sharing&fbclid=IwdGRjcAWMFuBjbGNrBYwW1GV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfo22DR5ytTC2-4UuEVjXEPvFqsFEpGOCuL63IzM5TVbS-ZabnGPhbBjCmGiQ_aem_MYc_nfpP1fV3X3uQJFP4Og&sort=13&direction=a
+
+
+
+Trilogia 
+Star Wars 
+
+
+https://drive.google.com/drive/mobile/folders/1Le_f4U-QdLZXPjn5AkZnT0F94diGPCUv?usp=sharing&fbclid=IwdGRjcAWMFyljbGNrBYwXHGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfYgoR2U1-i2JL_STiSo6lSip7WVzDuE4jiFUDAchZFOB552R5hMVS_WqGxOc_aem_xv-wzNGmekF4n9NFzkfJWg
+
+
+Celular um grito de socorro 
+
+
+https://drive.google.com/file/d/1rIg0puSSIru6JtgMCmRjc2bpPw7-8jgh/view?fbclid=IwdGRjcAWMF_JjbGNrBYwX7mV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH2wUedVVZjpyQfK-uYHa9_0k0iOudN_QOeMAFnNIboC38QBR2RG8W4lf-B1k_aem_wObiO-ct5jQviB2pYtwMIQ
+
+
+
+Medo 
+
+https://drive.google.com/file/d/1Cf6jRApa-oAd2H5Nm6bENLh3r-vSNZpj/view?fbclid=IwdGRjcAWMGR1jbGNrBYwZCmV4dG4DYWVtAzEwMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH6nHT1wF7iaQAStYkQCpMQrJ92wCxQqOBjAMHRrKLdVo8OzlWFWQdE3LjgUE_aem_xgyXHXUQvetYoJ3hcDV4VQ
+
+
+
+
+Dr Dolitle 2
+
+https://drive.google.com/file/d/1oR7YWfTQpGAlk2LZGikJXtqbG4qRsEB2/view?fbclid=IwdGRjcAWMGWRjbGNrBYwZYWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHx-fCGOgCSSZf7WEUfSmWbK7VKhqBWzJSnHcJ5nvNdsBOPzOrshSDRF8EzTT_aem_wObiO-ct5jQviB2pYtwMIQ
+
+
+
+O Vingador 
+
+https://drive.google.com/file/d/1DhHwy0uFaNSaAPpisjZIoVTlT3ZzzPz7/view?fbclid=IwdGRjcAWMHENjbGNrBYwcF2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfnL_e8LEYi12Fvi0nd0lUjRR82CfCDyU_Sjl2AEYkJzopAWp6b_D7QH3jTgI_aem_S4D7aOblcUWoUy83YGYUjQ
+
+
+
+Dr Dolitle
+
+
+https://drive.google.com/file/d/1WwaGY9HyM_z5-9yH6vlRoRCbgApuFaVO/view?fbclid=IwdGRjcAWMHIFjbGNrBYwcYWV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfKDucYrd1j3niEbbfu2EcKxfTnDpMQ5ftFG9UqTXFanGSoZlGpRqyy0vRrhQ_aem_7fXX-mlylLE0fmhD_m2Chw
+
+
+
+
+A Prova de Balas 
+
+
+https://drive.google.com/file/d/1m1PpTcCMaZpzxR911hhHkkmPB10WibY8/view?fbclid=IwdGRjcAWMHKdjbGNrBYwco2V4dG4DYWVtAzEwMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH_Ye1H9zju1YEgIHS0Ye0F6tXJC4EY5bWCKE-jYZy_Sxez5ya1QhGb3MZuoG_aem_xgyXHXUQvetYoJ3hcDV4VQ
+
+
+A Lenda do Cavalheiro 
+
+
+https://drive.google.com/file/d/15E5vO1K0q5b5a7ePhNX05x-BnxJyBfow/view?fbclid=IwdGRjcAWMHSJjbGNrBYwdH2V4dG4DYWVtAzEwMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHxqNvpgMYnstUKJPdhtCRpzwfz92MYkq8OwMyZaBlTyxSR0PQ9S3XvzTHXzU_aem_xgyXHXUQvetYoJ3hcDV4VQ
+
+
+
+
+
+
+
+
+
