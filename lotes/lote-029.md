@@ -1,0 +1,139 @@
+
+Momento Critico 
+
+https://drive.google.com/file/d/1H-LekicuKK9m8b9S7dvKoG7lk_gY_kNO/view?fbclid=IwdGRjcAWR5CRjbGNrBZHkIGV4dG4DYWVtAzEwMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH5-0hfwy0eNEJlF0WBUq823_VxvE-v7ejjVUTmww_SgFJOu6YkJExFBakivn_aem_xgyXHXUQvetYoJ3hcDV4VQ
+
+
+
+A Última Ameaça 
+
+
+https://drive.google.com/file/d/1PoKpIj41QKVf4J6nCuQexfY6Bp9XFVQN/view?fbclid=IwdGRjcAWR5JtjbGNrBZHkmWV4dG4DYWVtAzEwMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH2FbIUCa0z1GNQX_6pUvzbKqVwLU2HXhhkahCkisnFW16wV1ef0yhFQhyIKr_aem_xgyXHXUQvetYoJ3hcDV4VQ
+
+
+D Tox 
+
+https://drive.google.com/file/d/19aIz2sDuuifVReNJTaefGRGX8pJC62mf/view?fbclid=IwdGRjcAWR5eljbGNrBZHl5mV4dG4DYWVtAzEwMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3P2sTQDY3uwomSipW2w0TNG8fOkVeMu_9DIFMN2Nvt6lg_oK9pgp29wgS9f_aem_xgyXHXUQvetYoJ3hcDV4VQ
+
+
+
+
+Risco Máximo 
+
+
+https://drive.google.com/file/d/1ZtejBFO9mw3q30sdGs_YsaYcNoK0T8oU/view?fbclid=IwdGRjcAWR5oljbGNrBZHmh2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8yIhmTDtEKC5IH5ZFNNcEYMs81hOebREM6XMGpduV8I4NToeNQwHo_GELS2_aem_GnD9w14Jnx2qsJfrW0JW2Q
+
+
+
+
+Vivos 
+
+https://drive.google.com/file/d/17K294LmM7ICSEYweOxtaka4iGi7HqNCB/view?fbclid=IwdGRjcAWSDHJjbGNrBZIMaWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH-REByb4kErV4xoNWC794tZqCbkWQkKO_XjQfCCYqJXX500y5a-3lEHg-wOx_aem_GnD9w14Jnx2qsJfrW0JW2Q
+
+
+Batman a Queda do Morcego 
+
+https://drive.google.com/file/d/1Jj-D5_EXO2FDscLyDydhzaLhYUg6_sgG/view?t=419.498303&fbclid=IwVERDUAWSpRljbGNrBZBJcmV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf9GPzTDhjCSeCihkq5IT4bhOjcmuLqBgtANKtjUHfjNRmNsju7BigES3yEDA_aem_LUOLL-qHw_a5do7nZUtJdw
+
+
+
+Duna 3 
+
+
+https://drive.google.com/file/d/1qi0uz50_0EcY2SgRbiKoHCa2OGQMlfAF/view?fbclid=IwdGRjcAWSvgFjbGNrBZK952V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH1P_t1K10Xl8_igRn2MRc3blQlOuWuTTVBiStNx4iGPBzG7EO-16JK70E-Xv_aem_SJMeSz4RQbiyZ-yvBQXI7A
+
+
+Batman 
+
+https://drive.google.com/file/d/1Jj-D5_EXO2FDscLyDydhzaLhYUg6_sgG/view?t=419.498303&fbclid=IwVERDUAWSpM5jbGNrBZBJcmV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf9GPzTDhjCSeCihkq5IT4bhOjcmuLqBgtANKtjUHfjNRmNsju7BigES3yEDA_aem_LUOLL-qHw_a5do7nZUtJdw
+
+
+
+A Espera da felicidade 
+
+
+https://drive.google.com/file/d/1bXYDvBA4o-Fqy6nRewk4tyIXZcpNQt-4/view?fbclid=IwdGRjcAWTQg1jbGNrBZNB8WV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfJdDuZtRRYG5qy2pjnaGxAgNey5q5DezVYZNu0wkTaV2m16l7SuHA4ZwR0CA_aem_xMrKfgXvjnbpxeZN-ZR5FQ
+
+
+
+Os Vingadores 
+Senhor Destino 
+
+https://drive.google.com/file/d/1hVh-V23nQ0XXEJRmKh2D1W0UmM-5wkoG/view?fbclid=IwdGRjcAWTkuNjbGNrBZOS2GV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH0-xT9rrQCXwA6vqp49WcD7kwzp33im24KsBazDsH2m1OhqTGYxbvtIRxCxJ_aem_SJMeSz4RQbiyZ-yvBQXI7A
+
+
+
+Série desenho
+Naruto 
+Episódio 1 a 180 
+
+https://drive.google.com/drive/mobile/folders/1ptiwAiYyCtwkS270fHu4fwLMgiJpI4aY?fbclid=IwdGRjcAWT3bZjbGNrBZPdoGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf4XtfeZDUxSLZj2JbKjVysDcmA9v0g0uSyG_RcHCpu5nb9tcvcwQZpbrLQaw_aem_OL4VQaHATqz_3cPfX78Ueg
+
+
+
+Série desenho
+Naruto 
+Episódio 181 a 200 
+
+
+https://drive.google.com/drive/mobile/folders/1Gxy1Dth89qv9Aif8CsKmfa5kcRWJHb8W?usp=drive_link&fbclid=IwdGRjcAWT3hdjbGNrBZPeDWV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf0wkLdBmi2sk7cn4v9A2ehQC6sQkz8d4EAb_MQoiN4mNoLuQbVg44Yyy3soA_aem_lMnGPTbMuF8rIf3l4PzZbQ
+
+
+
+Série desenho
+Naruto 
+Episódio 201 a 300 
+
+
+https://drive.google.com/drive/mobile/folders/1MvS-60ASP-npSDYdyiK60wNpv3O8q1Vl/1EVM7Ttp0zWfcry8DxifNixlkrZy0g2dt?fbclid=IwdGRjcAWT3kNjbGNrBZPeOGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfJZSFNffzsOO75fY1R0K4UIT5pUxMXzxn-SHyhOMR8DBcG76Acqey7zxlek8_aem_aa9LjFe6sYPnTlCGQfAIEg&sort=13&direction=a
+
+
+
+Enigma de Outro Mundo 
+
+
+https://drive.google.com/file/d/1jDA0B3aQU78gBHG8n5T0dSlu3KvT6KHn/view?fbclid=IwdGRjcAWT_f1jbGNrBZP992V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHxxSJT2Fc0hx-_9zxrLJN6_hA_ZBz6hR8egQSHV4caVsQK53dNAJge3ij_Np_aem_GnD9w14Jnx2qsJfrW0JW2Q
+
+
+
+
+
+Nas profundezas do Mar sem fim 
+
+
+https://drive.google.com/file/d/0B_JatFT_TpCKS2o0Ujd1bVNNdU0/view?fbclid=IwdGRjcAWU6pxjbGNrBZTqmGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfG1s-DdNuStT9kgQ-MtD_x4iKUi7_H9D57T6csOXYMqu-DxJMZ0pOVaTcQ0o_aem__z1d63cPPmOo4VQi0PowZQ&resourcekey=0-SElZ_lLuSRMS3Oxxh_BYGw
+
+
+A Ponte do Espiões
+
+
+https://drive.google.com/file/d/1Am8wGej61DWrcz0hkKfTcJhC7wWzo_Rr/view?fbclid=IwdGRjcAWVyzJjbGNrBZXLKmV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfczVEvQwSiB_S3oFMwqP-5-7PsX4dJ-iZpJ3SCDY-FByjInuGBYmlT86yZx8_aem_eoZ7zY79APSv_eY_3B3Zxw
+
+
+X Mem  O Filme 
+
+
+https://drive.google.com/file/d/1QbTYbDjGlo7Kl0E_BDRQmbZzeTckUZq6/view?fbclid=IwdGRjcAWV0XVjbGNrBZXRWWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH_QEaPfP0-tZk-aI51AOL6a9ZtEhzbga6Lxh0Ep_ICX-25mj8NehGJCrO1_p_aem_GnD9w14Jnx2qsJfrW0JW2Q
+
+
+X Mem 2 
+
+
+https://drive.google.com/file/d/19exEOuPIJ8G_lDfVHFfWR4b4z1177s4l/view?fbclid=IwdGRjcAWV0ZtjbGNrBZXRl2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH0vVPTtfJPxqKYCoy5Vxo5EQGGuGIYIiTb4Rac4eJ31qkBCOI-qsmpHWKQSl_aem_GnD9w14Jnx2qsJfrW0JW2Q
+
+
+
+X Mem 
+O Confronto final 
+
+
+https://drive.google.com/file/d/1kB12UqPo0jkcRrFExGH_lgUqHFKobPii/view?fbclid=IwdGRjcAWV0a1jbGNrBZXRqmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8lsE5Qhsm7pVLOay2l3yke7h8Aw3mitwa7i66X0T_gNdRRsMOzbNg2zOHD7_aem_GnD9w14Jnx2qsJfrW0JW2Q
+
+
+X Mem 
+Origens Wolverine 
+
+
+https://drive.google.com/file/d/1Ato4RnBzpOVREf8O_cWr_WhlIc6sP9V4/view?fbclid=IwdGRjcAWV0chjbGNrBZXRxGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH-qjA_iUZ-Kalf8eCynZNP2Y4M5Pcw5FBpGn9vzX4l7JRc6ejEWoc74ch8jQ_aem_GnD9w14Jnx2qsJfrW0JW2Q
+
+
